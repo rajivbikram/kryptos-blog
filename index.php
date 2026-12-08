@@ -59,7 +59,51 @@
                 <a href="blog.php">View All</a>
             </div>
         </div>
+        <div class="row">
+            <div class="col-lg-3">
+                <div class="card">
+                    <img src="assets/img/Blog post-rafiki.svg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="card">
+                    <img src="assets/img/Blog post-rafiki.svg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="card">
+                    <img src="assets/img/Blog post-rafiki.svg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3">
+                <div class="card">
+                    <img src="assets/img/Blog post-rafiki.svg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
+
+    <footer class="bg-primary p-5 mt-5">
+        <p class="text-center text-light">
+            Copyright <?php echo date('Y'); ?> Rajiv Shah
+        </p>
+    </footer>
 
     <script src="assets/js/bootstrap.js"></script>
 </body>
